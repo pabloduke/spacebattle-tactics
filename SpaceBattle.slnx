@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SpaceBattle.Tests/SpaceBattle.Tests.csproj" />
+  <Project Path="SpaceBattle/SpaceBattle.csproj" />
+</Solution>
